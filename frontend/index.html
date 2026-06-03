@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Email Segregation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <h1>🚢 Shipping Email Segregation System</h1>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>Total Emails</h3>
+                <p id="totalEmails">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Tonnage</h3>
+                <p id="tonnage">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Cargo VC</h3>
+                <p id="cargoVC">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Cargo TC</h3>
+                <p id="cargoTC">0</p>
+            </div>
+
+        </div>
+
+        <div class="email-box">
+
+            <textarea
+                id="emailText"
+                placeholder="Paste Shipping Email Here..."
+            ></textarea>
+
+            <button onclick="processEmail()">
+                Process Email
+            </button>
+
+            <button onclick="loadMatches()">
+                Find Matches
+            </button>
+
+        </div>
+
+        <div id="matches"></div>
+
+        <div id="result"></div>
+
+        <h2>Recent Processed Emails</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Vessel, Cargo, Port..."
+            onkeyup="searchEmails()"
+        />
+
+        <table id="historyTable">
+
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Name</th>
+                    <th>Port</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
